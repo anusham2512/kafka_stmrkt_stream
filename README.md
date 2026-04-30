@@ -67,7 +67,3 @@ docker exec spark-master /opt/spark/bin/spark-submit \
 
 ### 7. Verify in AWS S3
 Check your S3 bucket — Parquet files appear every 30 seconds under `crypto-prices/`.
-
-## Notes
-- CoinGecko free tier allows ~30 calls/minute — producer is set to 30 second intervals
-- AWS credentials should never be committed to GitHub — use environment variables in production
